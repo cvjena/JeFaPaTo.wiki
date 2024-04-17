@@ -40,7 +40,7 @@ In the image below, each area is highlighted by a `red` box with the appropriate
     * With these three buttons, you can interact with the analysis.
     * The `Analyze` button starts the analysis with the currently selected features. Once you start this, the settings cannot be changed until completed.
     * The `Pause` button is only clickable once you start the analysis. It just stops on the current frame. If the analysis is paused, the button switches to `Continue` to continue the analysis.
-    * The `Stop` button aborts the analysis but triggers the saving mechanism. If you have activated the auto-save feature (see box 5), the results are saved in the same folder as the video. A save dialog window will open if you don't have this setting activated.
+    * The `Stop` button aborts the analysis but triggers the saving mechanism. If you have activated the auto-save feature (see box 5), the results are saved in the same folder as the video. A save dialog window will open if you don't activate this setting.
 
 4. Settings
     * This area contains all the settings for the video analysis.
@@ -58,11 +58,11 @@ In the image below, each area is highlighted by a `red` box with the appropriate
 
 ## 1. Loading/Selection of a video
 
-Once you understand the basic overview of the GUI, let's start with the actual extraction of the EAR score.
-For this tutorial, we use the `test_long.mp4` file in the [examples](https://github.com/cvjena/JeFaPaTo/tree/main/examples) folder. 
+Once you understand the basic overview of the GUI, let's start with extracting the EAR score.
+We use the `test_long.mp4` file in the [examples](https://github.com/cvjena/JeFaPaTo/tree/main/examples) folder for this tutorial. 
 So please download the video and follow along 😄.
 
-Once you have downloaded the video (or your own one), you can open the video either by dragging and dropping into the big area (see the image below) or using the `Open Video` button in the upper right corner of the GUI. In the opened window dialog, navigate to your video file.
+Once you have downloaded the video (or your one), you can open the video either by dragging and dropping into the big area (see the image below) or using the `Open Video` button in the upper right corner of the GUI. In the opened window dialog, navigate to your video file.
 After this, we are good to go for continuing.
 
 Please note, currently, we support formats listed below (capitalization of the file suffix does not matter).
@@ -77,17 +77,17 @@ If your video is in a different format, try to convert it with [ffmpeg](https://
 
 ![01_FileOpening_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/c03a401c-a17d-474f-880d-55f962f3943f)
 
-## 2. The Video is loaded
+## 2. The video is loaded
 
 After you follow one of the opening processes, your video should be visible (see the image below).
-In the full preview (red box 1), you should see the full frame.
+In the full preview (red box 1), you should see the entire frame.
 In the face preview (red box 2), you should only see the face area of the person you want to analyze.
-If the `Auto face find` checkbox (see red box 3) is activated, the bounding box should already be aligned with the face. If the selection fails (for whatever reason), you can manually adjust the box's location using your mouse.
+If the `Auto face find` checkbox (see red box 3) is activated, the bounding box should be aligned with the face. If the selection fails (for whatever reason), you can manually adjust the box's location using your mouse.
 If the `Use Bounding Box` checkbox is selected, only the face preview area (see red box 2) extracts facial features. We recommend leaving this on, as most algorithms only work on the explicit face area.
 
 ![02_VideoOpened_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/81bb7940-b6ad-4d69-871f-b27e1947a6bc)
 
-If your video was recorded vertically and still saved in a horizontal format, you can use the `Rotation` menu to update the frames accordingly (see highlighted area in the image below).
+Suppose your video was recorded vertically and still saved in a horizontal format. In that case, you can use the `Rotation` menu to update the frames accordingly (see highlighted area in the image below).
 The frame and face preview should be updated accordingly.
 In our case, this is not necessary. Select the `None` option in the `Rotation` menu.
 
@@ -95,7 +95,7 @@ In our case, this is not necessary. Select the `None` option in the `Rotation` m
 
 ## 3. Bounding Box Update
 
-As mentioned before, the bounding box is useful for constraining the area of interest you want to analyze.
+As mentioned before, the bounding box helps constrain the area of interest you want to analyze.
 By default, we want to find the best facial region.
 If you are unhappy with this selection, you can update the bonding box by moving it around and resizing it.
 For the resizing operations, please use the markers around the bounding box edges and corners (see the image below).
