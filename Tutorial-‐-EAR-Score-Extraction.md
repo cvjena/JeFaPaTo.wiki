@@ -1,7 +1,10 @@
 This first tutorial deals with extracting the [EAR score](https://vision.fe.uni-lj.si/cvww2016/proceedings/papers/05.pdf) based only on a video recording of a person.
 This is the base baseline for the later extraction of the blinks.
 The EAR score describes the ratio of eye width to height.
-Hence, a fully closed eye is around 0.0, and a normal open eye is between 0.25 and 0.40 (each individual is different, and the camera angle has a slight impact). 
+Hence, a fully closed eye is around 0.0, and a normal open eye is between 0.25 and 0.40 (each individual is different, and the camera angle has a slight impact).
+
+In the end, we will have an `EAR score` time series for the left (blue) and right (red) eye of the person (see image below).
+![target](https://github.com/cvjena/JeFaPaTo/assets/13612390/ba8379e2-2324-467c-a511-a8531a2934dd)
 
 ## EAR Score GUI - Selection
 
