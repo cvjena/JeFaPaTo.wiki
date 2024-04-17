@@ -77,6 +77,32 @@ If your video is in a different format, try to convert it with [ffmpeg](https://
 
 ![01_FileOpening_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/c03a401c-a17d-474f-880d-55f962f3943f)
 
+## 2. The Video is loaded
+
+After you follow one of the opening processes, your video should be visible (see the image below).
+In the full preview (red box 1), you should see the full frame.
+In the face preview (red box 2), you should only see the face area of the person you want to analyze.
+If the `Auto face find` checkbox (see red box 3) is activated, the bounding box should already be aligned with the face. If the selection fails (for whatever reason), you can manually adjust the box's location using your mouse.
+If the `Use Bounding Box` checkbox is selected, only the face preview area (see red box 2) extracts facial features. We recommend leaving this on, as most algorithms only work on the explicit face area.
+
+![02_VideoOpened_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/81bb7940-b6ad-4d69-871f-b27e1947a6bc)
+
+If your video was recorded vertically and still saved in a horizontal format, you can use the `Rotation` menu to update the frames accordingly (see highlighted area in the image below).
+The frame and face preview should be updated accordingly.
+In our case, this is not necessary. Select the `None` option in the `Rotation` menu.
+
+![02_VideoOpened_Rotated_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/fa4ab1d1-b9da-4b27-833e-2d3151481db2)
+
+## 3. Bounding Box Update
+
+As mentioned before, the bounding box is useful for constraining the area of interest you want to analyze.
+By default, we want to find the best facial region.
+If you are unhappy with this selection, you can update the bonding box by moving it around and resizing it.
+For the resizing operations, please use the markers around the bounding box edges and corners (see the image below).
+We keep the default location for this example video.
+
+![03_BoundingBox_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/c6a7626f-7b2a-4d1c-bd6f-1d3a957bfb80)
+
 # Eye Blinking Extraction
 
 [TODO]
