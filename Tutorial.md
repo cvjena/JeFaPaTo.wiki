@@ -103,6 +103,25 @@ We keep the default location for this example video.
 
 ![03_BoundingBox_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/c6a7626f-7b2a-4d1c-bd6f-1d3a957bfb80)
 
+## 4. Extraction Settings
+
+This is the last step before the extraction can start.
+Now, we have to select which kind of facial features we want to extract.
+
+1. The `Rotation` menu is included here once again to ensure your video is aligned.
+2. Facial Features - here, you can select which features you want to extract. We only check the `EAR2D6` feature.
+    * `EAR2D6` describes the `EAR` score based on the six 2D landmarks around the eye
+    * `EAR3D6` describes the `EAR` score based on the six 3D landmarks around the eye (please note that the z-coordinate is estimated by mediapipe)
+    * `Landmarks478` returns all of the facial landmarks of mediapipe
+    * `Landmarks68` returns the subset of commonly used 68 landmarks based on mediapipe
+3. Blend shapes - in this menu, you can check which of the 51 facial blend shapes you want to extract. We will not use any of these for this tutorial.
+
+For our targeted extraction, please note that we only use the `EAR2D6` facial feature.
+
+![04_Settings_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/58948799-b33e-4a9b-8180-1787aaf76107)
+
+
+
 # Eye Blinking Extraction
 
 [TODO]
