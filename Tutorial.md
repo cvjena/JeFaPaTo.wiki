@@ -13,7 +13,7 @@ This is the base baseline for the later extraction of the blinks.
 The EAR score describes the ratio of eye width to height.
 Hence, a fully closed eye is around 0.0, and a normal open eye is between 0.25 and 0.40 (each individual is different, and the camera angle has a slight impact). 
 
-## EAR Score GUI - Start
+## EAR Score GUI - Selection
 
 `JeFaPaTo's` GUI is built up using a vertical tab system to distinguish between the tasks (facial feature extraction and blinking analysis).
 To extract facial features like the `EAR score,` please select `Facial Feature Extraction` in the tab menu in the upper left corner of the GUI (the red arrow).
@@ -120,7 +120,61 @@ For our targeted extraction, please note that we only use the `EAR2D6` facial fe
 
 ![04_Settings_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/58948799-b33e-4a9b-8180-1787aaf76107)
 
+## 5. Start the Analysis
 
+Now, we have selected the facial bounding box and selected which facial features we want to extract (still only the `EAR2D6` feature).
+If we start the analysis using the `Analyze` button, there is no going back anymore.
+Please confirm if the GUI looks the same as the one below.
+
+Once you press the button, the setting cannot be changed anymore until the processing is complete.
+
+![05_AnalyzeStart_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/e80ee54e-45f8-4bea-96c3-d976ad48769c)
+
+## 6. During the Analysis
+
+While the processing runs, there is nothing more you can do but wait.
+However, the GUI gives you general information about what happens in the background.
+We highlighted the according areas in the image below.
+
+1. Feature Preview
+    * In the graph, the currently selected features (in our case, `EAR2D6` is shown as the red lines (right eye) and the blue lines (left eye).
+    * The graph automatically scrolls with the previewed frames. You can interact with graphs by zooming, scrolling, and panning. However, only data from the last 30 seconds of the video are displayed.
+    * The graph can be reset to the original view by pressing the button `Reset Graph Y-Range`
+2. Video interaction
+    * While the processing is running, the `Analyze` button is disabled. You can `Pause` or `Stop` the processing.
+3. Throughput
+    * In the lower-left corner of the GUI, you can see how the processing is going on in the background
+    * `Input` describes how many frames we can load from the video per second. This value is impacted by where you load the video and your CPU.
+    * `Processed` describes how many frames per second we can analyze by extracting the facial features. Your CPU and your GPU in the background impact this value.
+4. Processing Percentage
+    * We also display how much the video is already done, so you can easily estimate how much time roughly remains.
+5. Blink
+    * This is not part of the actual GUI, but we want to highlight how an actual blink looks in the `EAR score` time series. We will extract these in the next tutorial. So please keep reading :)  
+
+For now, we have to wait until the processing is finished.
+This solely depends on the length of your video and the strength of your CPU/GPU.
+Make yourself a tea and read a nice research paper.
+
+![06_AnalyzeBlink_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/6862f3c7-15cb-499c-b4b5-e4998bd67aa6)
+
+## 7. Completion of the Analysis
+
+Once the processing of the analysis is completed, `JeFaPaTo` should send you a notification via your operating system.
+The GUI did not change that much; it just means that the settings can be changed again.
+If you have the `Auto-save` feature activated, the features are saved automatically in the same folder as the video.
+We use the original video with the current timestamp attached to the name (see the images below)
+
+If you want to test other settings, you can change them and run the analysis again by pressing the `Analyze Video` button.
+Your results should not be overwritten, as the timestamp should be different. 
+
+![07_Resultsfinished_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/bf9285f7-0690-4392-8486-3f68ce751880)
+![08_AutoSave_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/a62475ce-8f7c-40a9-833e-3210655e87c8)
+
+## 8. End of Extraction
+
+Now, we have successfully extracted the `EAR score` of a video, and in the next tutorial, we will extract the actual blink information from it.
+The tutorial should have covered how to load and prepare the video, and you should now have a broad overview of which features you can extract.
+This would be the case for now with regard to facial feature extraction. Let's continue with the blink analysis.
 
 # Eye Blinking Extraction
 
