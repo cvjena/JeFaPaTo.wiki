@@ -56,6 +56,27 @@ In the image below, each area is highlighted by a `red` box with the appropriate
 
 ![00_Overview_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/5c47a80c-c5e5-49fa-b35a-debb8156bb7d)
 
+## 1. Loading/Selection of a video
+
+Once you understand the basic overview of the GUI, let's start with the actual extraction of the EAR score.
+For this tutorial, we use the `test_long.mp4` file in the [examples](https://github.com/cvjena/JeFaPaTo/tree/main/examples) folder. 
+So please download the video and follow along 😄.
+
+Once you have downloaded the video (or your own one), you can open the video either by dragging and dropping into the big area (see the image below) or using the `Open Video` button in the upper right corner of the GUI. In the opened window dialog, navigate to your video file.
+After this, we are good to go for continuing.
+
+Please note, currently, we support formats listed below (capitalization of the file suffix does not matter).
+If your video is in a different format, try to convert it with [ffmpeg](https://ffmpeg.org/) or create a new issue so we can help you.
+* .mp4
+* .flv
+* .ts
+* .mts
+* .avi
+* .mov
+* .wmv
+
+![01_FileOpening_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/c03a401c-a17d-474f-880d-55f962f3943f)
+
 # Eye Blinking Extraction
 
 [TODO]
