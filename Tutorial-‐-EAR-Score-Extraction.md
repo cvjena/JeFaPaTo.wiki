@@ -1,5 +1,3 @@
-# EAR Score Extraction
-
 This first tutorial deals with extracting the [EAR score](https://vision.fe.uni-lj.si/cvww2016/proceedings/papers/05.pdf) based only on a video recording of a person.
 This is the base baseline for the later extraction of the blinks.
 The EAR score describes the ratio of eye width to height.
@@ -167,7 +165,3 @@ Your results should not be overwritten, as the timestamp should be different.
 Now, we have successfully extracted the `EAR score` of a video, and in the next tutorial, we will extract the actual blink information from it.
 The tutorial should have covered how to load and prepare the video, and you should now have a broad overview of which features you can extract.
 This would be the case for now with regard to facial feature extraction. Let's continue with the blink analysis.
-
-# Eye Blinking Extraction
-
-[TODO]
