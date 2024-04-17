@@ -7,4 +7,22 @@ In the end, our goal is to recreate the following visual summary!
 
 ![target](https://github.com/cvjena/JeFaPaTo/assets/13612390/a629cb72-b463-4900-8f0e-5e820662b420)
 
-If you encounter any problem in understanding this tutorial, or `JeFaPaTo` behaves differently from what is expected, then do not hesitate and create a [new issue](https://github.com/cvjena/JeFaPaTo/issues/new), and we will try to help you. 
+If you encounter any problem in understanding this tutorial, or `JeFaPaTo` behaves differently from what is expected, then do not hesitate and create a [new issue](https://github.com/cvjena/JeFaPaTo/issues/new), and we will try to help you.
+
+## Blinking Extraction GUI - Selection
+
+## 0. GUI Overview
+
+## 1. FileLoading
+
+## 2. Help Settings
+
+## 3. Extraction Settings
+
+## 4. Extraction
+
+## 5. Checking
+
+## 6. Summary
+
+## 8. Exporting
