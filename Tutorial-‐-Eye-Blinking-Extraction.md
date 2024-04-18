@@ -69,14 +69,14 @@ As the GUI consists of many elements, we grouped them by utility and will explai
 During this tutorial, we focus on the 240 FPS examples `ear_score_240.csv` in the [examples](https://github.com/cvjena/JeFaPaTo/tree/main/examples) folder of the repository.
 You can load this file by dragging and dropping it into the graph area (`box 1` in the image below) or using the button in the upper-right corner.
 After loading the file successfully, the entire `EAR score` time series will be shown for the left (blue) and right (red) eye.
-However, errors could happen when trying to find the correct column headers in the feature `.csv` file.
-Therefore, if necessary, you can manually check and correct the selected columns by using the drop-down chosen for the left and right eye (see `box 2`).
+However, errors could happen when finding the correct column headers in the feature `.csv` file.
+Therefore, if necessary, you can manually check and correct the selected columns using the drop-down chosen for the left and right eye (see `box 2`).
 
 The extraction settings menu becomes enabled after the file is fully loaded (see `box 3`).
 In the next section, we will show how to interact with it and how to get some help for the features.
 
 You can interact freely with the whole graph by scrolling, zooming, and panning.
-In the lower-left corner, an, `A` might appear (default feature of the used plotting library); you can press it to auto-scale the graph to fill the complete x and y-axis ranges.
+In the lower-left corner, an `A` might appear (default feature of the used plotting library); you can press it to auto-scale the graph to fill the complete x and y-axis ranges.
 
 ![01_FileLoaded_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/f55b85f1-cc71-4815-b077-f0c4a41d3e5f)
 
@@ -91,7 +91,7 @@ This will cause a new help window to appear, showing all the information, includ
 
 After you read the recommendations for the `240 FPS` case, we will set the values accordingly.
 We build the extraction algorithm based on the `scipy.signal.find_peaks` algorithm. Hence, we follow a similar naming scheme.
-If something is unclear for a specific value, press the `?` button to get more help inside of `JeFaPaTo`.
+If something is unclear for a specific value, press the `?` button to get more help inside `JeFaPaTo`.
 
 Currently, most settings are used to measure `frames`.
 We opened a new issue to make them frame-invariant and give everything in `ms` instead; thus, only the `FPS` selection matters.
@@ -106,7 +106,7 @@ We review the existing settings and their recommended values for `240 FPS`.
 * **Partial Threshold Left**: is the value for labeling a blink either `partial` or `complete`. Using the value `auto`, the splitting is learned in a data-driven way using Otsu's algorithm.
 * **Partial Threshold Right**: same as for the left eye.
 
-* **Smoothing**: We support optional smoothing by using a `Savgol Filter` onto the `EAR score` time series. We recommend a **windowsize** of `7` and a polynomial degree of `3`.
+* **Smoothing**: We support optional smoothing using a `Savgol Filter` onto the `EAR score` time series. We recommend a **windowsize** of `7` and a polynomial degree of `3`.
 
 After you set these values, press the `Extract Blinks` button below the settings, and we will look at the extract blinks.
 
@@ -114,7 +114,7 @@ After you set these values, press the `Extract Blinks` button below the settings
 
 ## 4. Extraction
 
-Once you have pressed the extraction button and the processing completes, a table will appear in the `box 1` area.
+Once you have pressed the extraction button and the processing is complete, a table will appear in the `box 1` area.
 All extracted and matched blinks for the left and right eye will appear.
 Also, each blink will be labeled as either `partial` or `complete`.
 
@@ -124,7 +124,7 @@ At this point, the `Compute Summary` buttons are enabled (see `box 3`), and the 
 
 A pop-up window will inform the user if an error occurs during the extraction.
 Please note that if an issue with the settings configuration leads to invalid results, the user should try to solve these issues themselves.
-If an unexpected code error arises, the user should open up a [new issue on Github](https://github.com/cvjena/JeFaPaTo/issues/new), such that we can investigate the underlying cause.
+If an unexpected code error arises, the user should open up a [new issue on Github](https://github.com/cvjena/JeFaPaTo/issues/new) so that we can investigate the underlying cause.
 
 Before creating a summary of the blinks, we now elaborate on how to check if the extracted blinks are valid in case the user wants to confirm it.
 
@@ -138,13 +138,13 @@ Please note that for really long videos (1h+), there is an [issue with the frame
 However, the cause is the underlying library for accessing the video stream data, not `JeFaPaTo` itself, but we will still address this issue. 
 
 After loading the video, the first frame will be shown by default, and a simple face detection algorithm tries to center around the facial area.
-Please note that we assume that only one person is visible in the frame.
+So that you know, we assume that only one person is visible in the frame.
 
 ![05_VideoLoaded_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/45fded4c-5826-434a-9b2a-89de09d199e2)
 
 If you now interact with the table by clicking on any of the rows (see `box 1`) below, the GUI will shift its focus to that exact frame.
 In that movement, the graph below will center its view around that blink's apex (see `box 2`), and the according frame (see `box 3`) will be loaded from the video.
-This way, you can either confirm or change the annotation label for the left and right eye by using the drop-down menu.
+This way, you can confirm or change the annotation label for the left and right eye using the drop-down menu.
 The colors help to identify the according label, `white` for not a blink, `yellow` for a partial blink, and `green` for a complete blink.
 The label `None` might appear if a left or right eye blink happened with the other eye.
 
@@ -169,7 +169,7 @@ But we will now switch to a more interesting and comprehensive visual summary.
 ![07_SummaryTable_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/24f3094a-d754-485a-ba56-01d44fa6b8e6)
 
 Switch the according tab (see the red arrow image below).
-Now, the visual summary should be visible and give you insight into how the blinking behavior varies throughout the video.
+The visual summary should be visible and give insight into how the blinking behavior varies throughout the video.
 For more information on how to read this graph, please see the main [wiki entry](https://github.com/cvjena/JeFaPaTo/wiki#visual-summary).
 
 ![07_SummaryVisual_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/ca44b08b-4ed4-4dd1-a8f9-6aad17865004)
@@ -180,11 +180,11 @@ In this last step, we will discuss how to export the results of `JeFaPaTo`.
 First, we export the extracted blinks, the matched blinks table, and (if you computed the summary) the summary table.
 This can be done by pressing the `Save` button in the export menu (see `box 1`).
 The files are automatically saved next to the original input `.csv` file and can now be opened by other programs for further analysis.
-The resulting files might vary depending on the export format you chose (see the GUI overview for that).
+The resulting files might vary depending on your chosen export format (see the GUI overview).
 
 ![08_Export_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/9f5cf096-918c-4114-9ea9-a1a4161b47f6)
 
-Here, we show the resulting files `Excel` looks opened in `LibreOffice`.
+Here, we show how the resulting `Excel file` looks when opened in `LibreOffice`.
 You see the same tables in `JeFaPaTo` with the same column naming as in the GUI (see `box 1`).
 Each table is saved in the corresponding sheet (see `box 2`).
 
@@ -197,7 +197,7 @@ You can open the saving menu by right-clicking the graph and selecting the `Expo
 
 Once this window opens (see `arrow 1`), select `Image File` (`arrow 2`).
 Now, you can change the graph's resolution (`arrow 3`).
-Lastly, you can copy the graph to your clipboard (`arrow 4`) or `export` to your local hard drive (`arrow 5`).
+Copy the graph to your clipboard (arrow 4`) or export it to your local hard drive (arrow 5`).
 
 ![08_ExportGraph_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/14cdcd04-7f0e-4087-8e93-53d12a2446a9)
 
