@@ -27,5 +27,6 @@ Also, we give more insights into how and which facial features are computed and 
 * [Facial Feature Description](https://github.com/cvjena/JeFaPaTo/wiki/Facial-Feature-Description)
 * [Visual Summary](https://github.com/cvjena/JeFaPaTo/wiki/Visual-Summary)
 * [Tips and Tricks](https://github.com/cvjena/JeFaPaTo/wiki/Tips-And-Tricks)
+* [Recommended Recording Setup](https://github.com/cvjena/JeFaPaTo/wiki/Recommended-Recording-Setup)
 
 
