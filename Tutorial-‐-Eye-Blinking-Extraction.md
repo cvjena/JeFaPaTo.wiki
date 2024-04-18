@@ -154,14 +154,53 @@ Once this optional step is done, the Summary can be computed.
 ![06_VideoAnnotatedClick_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/5c231355-e0f9-43a7-95e7-c82d6235c6d1)
 
 ## 5. Summary
+
+At this point we assume that the annotations and blinking have been corfirmed (if necessary).
+Now we are going to compute the statistic of the blinks to get a nice overview of what has happened during the video.
+
+First of all the button `Compute Summary` has to be pressed.
+
 ![07_BeforeSummary_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/87dae28b-c9d8-44e8-8958-eddcfd802d51)
+
+After that, the GUI should also automatically switch to a new tab (see `box 1`) image below.
+Here the interesting statistics are listed as a simple table (which will be also saved during the `Export` step).
+But we are now going to switch to more interesting and comprensive visual summary.
+
 ![07_SummaryTable_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/24f3094a-d754-485a-ba56-01d44fa6b8e6)
+
+For that, switch the according tab (see the red arrow image below).
+Now the visual summary should be visible and gives you insight how the blinking behaviour varies throughout the video.
+For more information how to read this graph, please see the main [wiki entry](https://github.com/cvjena/JeFaPaTo/wiki#visual-summary).
+
 ![07_SummaryVisual_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/ca44b08b-4ed4-4dd1-a8f9-6aad17865004)
 
-
-
 ## 6. Exporting
+
+In this last step we are going to discuss how to export the results of `JeFaPaTo`.
+First, we export the extracted blinks, the matched blinks table, and (if you computed the summary) the summary table.
+This can be done by pressing the `Save` button in the export menu (see `box 1`).
+The files are automatically saved next to the original input `.csv` file and can now be opened by other programs for further analysis.
+Depending on the export format you chose, the resulting files might vary (see the GUI overview for that).
+
 ![08_Export_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/9f5cf096-918c-4114-9ea9-a1a4161b47f6)
-![08_ExportGraph_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/14cdcd04-7f0e-4087-8e93-53d12a2446a9)
+
+Here we show the resulting files `Excel` looks opened in `LibreOffice`.
+You see the same tables as in `JeFaPaTo` with same column naming as in the GUI (see `box 1`).
+Each of the tables is saved in the corresponding sheet (see `box 2`).
+
 ![08_ResultsFile_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/680b268e-4f28-40ae-bbcf-c6aee6650ee1)
 
+To export the visual summary, we rely on the saving interface of the [pyqtgraph](https://pyqtgraph.readthedocs.io/en/latest/).
+You can open the saving menu, by right-clicking the graph and select the `Export` option in the flowting window menu.
+
+Once this window opened (see `arrow 1`), select `Image File` (`arrow 2`).
+Now you can change the resolution of the graph (`arrow 3`).
+Lastly you can either `copy` the graph to your clip board (`arrow 4`) or `export` to your local hard drive (`arrow 5`).
+
+![08_ExportGraph_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/14cdcd04-7f0e-4087-8e93-53d12a2446a9)
+
+## Last words
+
+This would be the end of the tutorial how to extract blinks!
+Now you can use the resulting files to do some statistical test among in your favoriute other tool, suchs as `scipy`, `R`, or even `SPSS`.
+If you still have issues or other problems, please create a [new issue on Github](https://github.com/cvjena/JeFaPaTo/issues/new) so we can easily help you!
