@@ -199,7 +199,7 @@ You can open the saving menu by right-clicking the graph and selecting the `Expo
 
 Once this window opens (see `arrow 1`), select `Image File` (`arrow 2`).
 Now, you can change the graph's resolution (`arrow 3`).
-Copy the graph to your clipboard (arrow 4`) or export it to your local hard drive (arrow 5`).
+Copy the graph to your clipboard (`arrow 4`) or export it to your local hard drive (`arrow 5`).
 
 ![08_ExportGraph_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/14cdcd04-7f0e-4087-8e93-53d12a2446a9)
 
