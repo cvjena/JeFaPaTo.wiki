@@ -12,10 +12,10 @@ If you encounter any problem in understanding this tutorial, or `JeFaPaTo` behav
 ## Blinking Extraction GUI - Selection
 
 `JeFaPaTo's` GUI is built up using a vertical tab system to distinguish between the tasks (facial feature extraction and blinking extraction). 
-To extract facial features like the EAR score, please select Facial Feature Extraction in the tab menu in the upper left corner of the GUI (the red arrow). So that you know, this is the default start view of JeFaPaTo after startup. 
+To extract `blinks`, please select `Blinking extraction` in the tab menu in the upper left corner of the GUI (the red arrow).
+Please note that this view is not the default view, so ensure you are in the correct window. 
 
 ![00_Overview_selection](https://github.com/cvjena/JeFaPaTo/assets/13612390/d73cbcb8-f713-4c3e-936f-33ac5cee2e3a)
-
 
 ## 0. GUI Overview
 
