@@ -190,6 +190,8 @@ Each of the tables is saved in the corresponding sheet (see `box 2`).
 
 ![08_ResultsFile_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/680b268e-4f28-40ae-bbcf-c6aee6650ee1)
 
+### 6.1 Exporting the visual summary
+
 To export the visual summary, we rely on the saving interface of the [pyqtgraph](https://pyqtgraph.readthedocs.io/en/latest/).
 You can open the saving menu, by right-clicking the graph and select the `Export` option in the flowting window menu.
 
