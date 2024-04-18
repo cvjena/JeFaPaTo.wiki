@@ -28,9 +28,11 @@ In the image below, each area is highlighted by a `red` box with the appropriate
     * The video preview frame is updated continuously every 5th frame (default value). You can also change the value of `Update Delay` in `box 5`. So, as you know, this might freeze the GUI interactions during the extraction.
 
 2. Feature Range Preview
-    * This area shows you the extracted feature values during the video analysis.
+    * This area shows you the extracted feature values during the video analysis. In this case, the `x-axis` is negative to represent the past time.
     * The `EAR` scores are shown in `red` for the right eye and `blue` for the left eye.
+    * During the extraction, a `green` line will be plotted. This line indicates whether the extraction was valid [0] or invalid [1]. This is useful for checking in later processing steps to see whether or not to use the data.
     * All other features are still shown as `black` graphs.
+    * In the lower-left corner of the graph, a small `A` button will appear when extracting the facial features. This is a default feature of the plotting library we use ([pyqtgraph](https://pyqtgraph.readthedocs.io/en/latest/#)). This button auto-scales the `x` and `y` axes to cover their full range. 
 
 3. Analysis Interaktion
     * With these three buttons, you can interact with the analysis.
