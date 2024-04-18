@@ -194,6 +194,7 @@ Each table is saved in the corresponding sheet (see `box 2`).
 
 To export the visual summary, we rely on the saving interface of the [pyqtgraph](https://pyqtgraph.readthedocs.io/en/latest/).
 You can open the saving menu by right-clicking the graph and selecting the `Export` option in the flowting window menu.
+(Please note, if you don't see the `Export` window, it might opened either in the background or on a second screen.)
 
 Once this window opens (see `arrow 1`), select `Image File` (`arrow 2`).
 Now, you can change the graph's resolution (`arrow 3`).
