@@ -1,4 +1,6 @@
 Welcome to the JeFaPaTo wiki!
+In this wiki, we give a short overview of how to use `JeFaPaTo` and try to support you with simple tutorials to help you create your interesting studies later.
+If you have any questions or issues or find errors, please let us know via the [issue function](https://github.com/cvjena/JeFaPaTo/issues) of GitHub. 
 
 ## Tutorials
 This page contains an overview of the tutorials on how to use `JeFaPaTo.`
@@ -23,8 +25,8 @@ The current tutorials are:
 
 ## Background Information
 
-This section will discuss some of the details of the inner workings of `JeFaPaTo`.
-Especially information about expected file formats, computer vision models, and the correctness of the calculation will be addressed.
+This section will discuss some details of the inner workings of `JeFaPaTo`.
+Mainly, information about expected file formats, computer vision models, and the correctness of the calculation will be addressed.
 
 ### File Formats
 
