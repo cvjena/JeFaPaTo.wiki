@@ -24,6 +24,7 @@ Also, we give more insights into how and which facial features are computed and 
 * [Input File Formats](https://github.com/cvjena/JeFaPaTo/wiki/Input-File-Formats)
 * [Output File Formats](https://github.com/cvjena/JeFaPaTo/wiki/Output-File-Formats)
 * [Computer Vision Models and Further Methods](https://github.com/cvjena/JeFaPaTo/wiki/Computer-Vision-Models-and-Further-Methods)
+* [Facial Feature Description](https://github.com/cvjena/JeFaPaTo/wiki/Facial-Feature-Description)
 * [Visual Summary](https://github.com/cvjena/JeFaPaTo/wiki/Visual-Summary)
 * [Tips and Tricks](https://github.com/cvjena/JeFaPaTo/wiki/Tips-And-Tricks)
 
