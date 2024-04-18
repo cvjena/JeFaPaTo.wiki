@@ -178,4 +178,4 @@ Your results should not be overwritten, as the timestamp should be different.
 
 Now, we have successfully extracted the `EAR score` of a video, and in the next tutorial, we will extract the actual blink information from it.
 The tutorial should have covered how to load and prepare the video, and you should now have a broad overview of which features you can extract.
-This would be the case for now with regard to facial feature extraction. Let's continue with the blink analysis.
+This would be the case for now with regard to facial feature extraction. Let's continue with the [blink extraction](https://github.com/cvjena/JeFaPaTo/wiki/Tutorial-%E2%80%90-Eye-Blinking-Extraction).
