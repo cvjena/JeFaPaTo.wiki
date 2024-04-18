@@ -105,6 +105,7 @@ We review the existing settings and their recommended values for `240 FPS`.
 * **Maximum Matching Distance**: describes how many frames are allowed between a left and right eye blink to be considered a match. We attempt to match the left and right eye blinks, and small asynchronicity might appear.
 * **Partial Threshold Left**: is the value for labeling a blink either `partial` or `complete`. Using the value `auto`, the splitting is learned in a data-driven way using Otsu's algorithm.
 * **Partial Threshold Right**: same as for the left eye.
+* **Video FPS**: This value converts all measurements from `frame-based` into `time-based` for later statistical analysis. This depends on the *original* recording of the video (not the internally saved one! be sure to choose the correct one) 
 
 * **Smoothing**: We support optional smoothing using a `Savgol Filter` onto the `EAR score` time series. We recommend a **windowsize** of `7` and a polynomial degree of `3`.
 
