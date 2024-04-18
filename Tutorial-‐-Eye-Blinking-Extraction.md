@@ -161,7 +161,7 @@ Once this optional step is done, the Summary can be computed.
 
 
 ## 6. Exporting
-![08_Export_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/9c6fe977-1ae7-4fd6-bcd9-29ff85b0d46d)
+![08_Export_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/9f5cf096-918c-4114-9ea9-a1a4161b47f6)
 ![08_ExportGraph_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/14cdcd04-7f0e-4087-8e93-53d12a2446a9)
 ![08_ResultsFile_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/680b268e-4f28-40ae-bbcf-c6aee6650ee1)
 
