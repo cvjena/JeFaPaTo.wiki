@@ -73,6 +73,8 @@ If your video is in a different format, try to convert it with [ffmpeg](https://
 * .mov
 * .wmv
 
+For more information about the video formats, camera setup, and general recommendations, please check the main [wiki page](https://github.com/cvjena/JeFaPaTo/wiki). 
+
 ![01_FileOpening_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/c03a401c-a17d-474f-880d-55f962f3943f)
 
 ## 2. The video is loaded
