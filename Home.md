@@ -1,4 +1,6 @@
 Welcome to the JeFaPaTo wiki!
+In this wiki, we give a short overview of how to use `JeFaPaTo` and try to support you with simple tutorials to help you create your interesting studies later.
+If you have any questions or issues or find errors, please let us know via the [issue function](https://github.com/cvjena/JeFaPaTo/issues) of GitHub. 
 
 ## Tutorials
 This page contains an overview of the tutorials on how to use `JeFaPaTo.`
@@ -65,8 +67,6 @@ In the image below you can see such a extraction result:
 * **BS_Valid**: is `True` or `False` if the extraction of the facial blendshapes was valid eg. the face was fully visible.
 
 #### Eye Blinkind Extraction
-
-
 
 ### Computer Vision Models and Further Methods
 
