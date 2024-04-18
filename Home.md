@@ -13,6 +13,12 @@ The current tutorials are:
 * [EAR Score Extraction](https://github.com/cvjena/JeFaPaTo/wiki/Tutorial-%E2%80%90-EAR-Score-Extraction)
 * [Eye Blinking Extraction](https://github.com/cvjena/JeFaPaTo/wiki/Tutorial-%E2%80%90-Eye-Blinking-Extraction)
 
+## JeFaPaTo Output
+
+### Feature Files
+
+### Visual Summary
+
 ## Background Information
 
 This section will discuss some of the details of the inner workings of `JeFaPaTo`.
