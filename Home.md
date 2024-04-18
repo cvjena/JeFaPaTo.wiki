@@ -19,6 +19,8 @@ The current tutorials are:
 
 ### Visual Summary
 
+## Tips and Tricks
+
 ## Background Information
 
 This section will discuss some of the details of the inner workings of `JeFaPaTo`.
