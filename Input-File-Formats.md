@@ -11,7 +11,7 @@ Regarding the video files, we currently support the same ones as [OpenCV](https:
 * .mov
 * .wmv
 
-We tested `JeFaPaTo's capabilities regarding different video resolutions, and all tests with `1280x720`, `1920x1080`, and `3840x2160` succeeded.
+We tested `JeFaPaTo's` capabilities regarding different video resolutions, and all tests with `1280x720`, `1920x1080`, and `3840x2160` succeeded.
 In our custom loading threads in the background, we limit RAM usage so as not to crash a computer.
 Therefore, loading and processing speed rely on the computer's CPU, GPU, and hard disk space.
 If a video was recorded in a different orientation, you can use the `Rotation` setting inside the extraction GUI to adjust that.
