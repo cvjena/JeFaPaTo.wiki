@@ -154,10 +154,14 @@ Once this optional step is done, the Summary can be computed.
 ![06_VideoAnnotatedClick_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/5c231355-e0f9-43a7-95e7-c82d6235c6d1)
 
 ## 5. Summary
+![07_BeforeSummary_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/87dae28b-c9d8-44e8-8958-eddcfd802d51)
+![07_SummaryTable_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/24f3094a-d754-485a-ba56-01d44fa6b8e6)
+![07_SummaryVisual_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/ca44b08b-4ed4-4dd1-a8f9-6aad17865004)
 
-![07_SummaryTable_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/c60e5d76-f6f6-42ce-99fb-be3d0327f1ea)
-![07_SummaryVisual_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/20624104-1347-41d9-81d4-af93cb0c0787)
+
 
 ## 6. Exporting
 ![08_Export_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/9c6fe977-1ae7-4fd6-bcd9-29ff85b0d46d)
-![08_ResultsFile_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390//home/buechner/Pictures/Screenshots/Screenshot from 2024-04-18 10-15-09.pngd33f9938-2069-4471-856d-72f8db46b0c5)
+![08_ExportGraph_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/14cdcd04-7f0e-4087-8e93-53d12a2446a9)
+![08_ResultsFile_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/680b268e-4f28-40ae-bbcf-c6aee6650ee1)
+
