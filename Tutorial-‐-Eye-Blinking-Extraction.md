@@ -171,7 +171,7 @@ But we will now switch to a more interesting and comprehensive visual summary.
 
 Switch the according tab (see the red arrow image below).
 The visual summary should be visible and give insight into how the blinking behavior varies throughout the video.
-For more information on how to read this graph, please see the main [wiki entry](https://github.com/cvjena/JeFaPaTo/wiki#visual-summary).
+For more information on how to read this graph, please see the according [wiki entry](https://github.com/cvjena/JeFaPaTo/wiki/Visual-Summary).
 
 ![07_SummaryVisual_anno](https://github.com/cvjena/JeFaPaTo/assets/13612390/ca44b08b-4ed4-4dd1-a8f9-6aad17865004)
 
@@ -195,7 +195,7 @@ Each table is saved in the corresponding sheet (see `box 2`).
 
 To export the visual summary, we rely on the saving interface of the [pyqtgraph](https://pyqtgraph.readthedocs.io/en/latest/).
 You can open the saving menu by right-clicking the graph and selecting the `Export` option in the flowting window menu.
-(Please note, if you don't see the `Export` window, it might opened either in the background or on a second screen.)
+(Please note, if you don't see the `Export` window, it might open either in the background or on a second screen.)
 
 Once this window opens (see `arrow 1`), select `Image File` (`arrow 2`).
 Now, you can change the graph's resolution (`arrow 3`).
