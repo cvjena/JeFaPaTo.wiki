@@ -161,8 +161,12 @@ Make yourself a tea and read a nice research paper.
 
 Once the processing of the analysis is completed, `JeFaPaTo` should send you a notification via your operating system.
 The GUI did not change that much; it just means that the settings can be changed again.
-If you have the `Auto-save` feature activated, the features are saved automatically in the same folder as the video.
-We use the original video with the current timestamp attached to the name (see the images below)
+If you have the `Auto-save` feature activated, the features are saved in a `.csv` file automatically in the same folder as the video.
+We use the original video with the current timestamp attached to the name (see the images below).
+
+The `.csv` file contains a row for each frame of the video and columns for each selected feature.
+In our case, your feature file will contain `EAR2D6_l` and `EAR2D6_r`, which are the `EAR scores` both both left and right eye, as well as `EAR_valid` to indicate whether the extraction was correct.
+This three columns will be used during the `blinking extraction`.
 
 If you want to test other settings, you can change them and run the analysis again by pressing the `Analyze Video` button.
 Your results should not be overwritten, as the timestamp should be different. 
