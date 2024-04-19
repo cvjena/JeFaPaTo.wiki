@@ -1,14 +1,17 @@
-This section describes how to install JeFaPaTo from source. If you want to use the precompiled binaries, please refer to the [README.md](../README.md).
+This section describes how to install JeFaPaTo from the source.
+If you want to use the precompiled binaries, please refer to the [main page](https://github.com/cvjena/JeFaPaTo) or download them directly from the [release page](https://github.com/cvjena/JeFaPaTo/releases).
 
-The general installation process is the same for all platforms as we highly recommend the usage of `conda` to manage the dependencies. Even though `conda` is not required and `venv` would be sufficient enough, it is highly recommended to use it.
-If you decide to use `venv`, please refer to the [venv documentation](https://docs.python.org/3/library/venv.html) for further instructions and manually install the dependencies listed in the [requirements.txt](requirements.txt) file and the [requirements-dev.txt](requirements-dev.txt).
-If you have issues with the `venv` installation, you can find some inspiration in the [build_mac-intel_v13.sh](build_mac-intel_v13.sh) script as we used it to build the binaries for macOS to avoid conflicts with the `conda` python.
+The general installation process is the same for all platforms, and we highly recommend the use of `conda` to manage the dependencies. Even though `conda` is not required and `venv` would be sufficient, it is highly recommended that you use it.
+
+If you decide to use `venv`, please refer to the [venv documentation](https://docs.python.org/3/library/venv.html) for further instructions and manually install the dependencies listed in the [requirements.txt](https://github.com/cvjena/JeFaPaTo/blob/main/requirements.txt) file and the [requirements-dev.txt](https://github.com/cvjena/JeFaPaTo/blob/main/requirements-dev.txt).
+
+If you have issues with the `venv` installation, you can find some inspiration in the [build_mac-intel_v13.sh](build_mac-intel_v13.sh) script, as we used it to build the binaries for macOS to avoid conflicts with the `conda` python.
 
 ## Prerequisites
 
-JeFaPaTo utilizes only packages available through the `python package index (PyPI)`. We did our best to enforce correct versioning of the dependencies, but we cannot guarantee that the installation will work with newer versions of the packages. Also for sending notifications via `plyer` some systems need further dependencies but require we hope to got them all. Please refer to the [plyer documentation](https://plyer.readthedocs.io/en/latest/) for further instructions if you encounter any issues, and please let us know via the [issue tracker](https://github.com/cvjena/JeFaPaTo/issues/new).
+JeFaPaTo utilizes only packages available through the `python package index (PyPI)`. We did our best to enforce the correct versioning of the dependencies, but we cannot guarantee that the installation will work with newer versions of the packages. Also, for sending notifications via `plyer,` some systems need further dependencies, but we hope to get them all. Please refer to the [plyer documentation](https://plyer.readthedocs.io/en/latest/) for further instructions if you encounter any issues, and please let us know via the [issue tracker](https://github.com/cvjena/JeFaPaTo/issues/new).
 
-If your dbus is not configured correctly, you might have to install the following packages:
+If your `dbus` is not configured correctly, you might have to install the following packages:
 
 ```bash
 sudo apt install build-essential libdbus-glib-1-dev libgirepository1.0-dev
@@ -16,7 +19,7 @@ sudo apt install build-essential libdbus-glib-1-dev libgirepository1.0-dev
 
 We currently use `Python 3.10` to develop JeFaPaTo, and older versions are not recommended as make high usage of the new typing features. We recommend using `Python 3.10` or newer, but we cannot guarantee that it will work with older versions.
 
-## Local installation
+## Local installation - Conda
 
 The installation, without using our precompiled binaries, is the same for all platforms.
 We assume that you have `conda` installed and configured. If not, please refer to the [conda documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/install/) for further instructions.
@@ -42,22 +45,52 @@ conda install libpython-static -y
 python -m pip install -r requirements-dev.txt
 python -m pip install -e .
 ```
+## Local installation - Venv
 
-## Usage
+We assume you have Python set up and running on your system (Windows, Linux, or macOS).
+The following steps should be the same for all of them:
+
+```bash
+python3 -m venv jefapato
+```
+
+Then activate it
+**Windows**:
+```cmd
+# In cmd.exe
+jefapato\Scripts\activate.bat
+```
+
+```powershell
+# In PowerShell
+jefapato\Scripts\Activate.ps1
+```
+
+**Linux and MacOS**
+```bash
+source jefapato/bin/activate
+```
+
+Lastly, install all requirements:
+```bash
+pip install -r requirements.txt
+```
+
+## Running `JeFaPaTo`
 
 After the installation, you can run JeFaPaTo with the following command:
 
 ```bash
-# assuming you activated the conda environment :^)
-# else conda activate jefapato
+# assuming you activated the conda environment or virtual environment:^)
 python main.py
 ```
 
 The GUI should open, intermediate information should be visible in the terminal, and you can start using JeFaPaTo.
+We recommend following the tutorials in the [Wiki](https://github.com/cvjena/JeFaPaTo/wiki) to get a good overview of the functionalities.
 
-## Build the binaries
+# Building the binaries
 
-This section describes how to build the binaries for the different platforms. We recommend using the precompiled binaries, but if you want to build them yourself, you can follow the instructions below, but please note that we do not guarantee that the binaries will work on your system.
+This section describes how to build the binaries for the different platforms. We recommend using the precompiled binaries, but if you want to build them yourself, you can follow the instructions below. please note that we do not guarantee that the binaries will work on your system.
 
 The binaries are built with `pyinstaller`, and each platform has its own script to build the binaries. The scripts are fully automated but not yet hooked into the CI/CD pipeline. Hence, we currently build the binaries manually and upload them to the [release page]().
 If you want to build the binaries yourself, you can use the following scripts:
