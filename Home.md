@@ -12,6 +12,7 @@ All steps include annotated images with `red` boxes, arrows, or numbers to guide
 If you have any problem with something being unclear, please open an [issue](https://github.com/cvjena/JeFaPaTo/issues) so we can improve the wiki tutorials together for other users 😄
 
 The current tutorials are:
+* [Installation](https://github.com/cvjena/JeFaPaTo/wiki/Installation)
 * [EAR Score Extraction](https://github.com/cvjena/JeFaPaTo/wiki/Tutorial-%E2%80%90-EAR-Score-Extraction)
 * [Eye Blinking Extraction](https://github.com/cvjena/JeFaPaTo/wiki/Tutorial-%E2%80%90-Eye-Blinking-Extraction)
 
@@ -21,6 +22,7 @@ This section will discuss some details of the inner workings of `JeFaPaTo.`
 Mainly, information about expected input files and generated output formats, computer vision models, and the correctness of the calculation will be addressed.
 Also, we give more insights into how and which facial features are computed and how to read the visual summary of the statistics.
 
+* [Installation](https://github.com/cvjena/JeFaPaTo/wiki/Installation)
 * [Input File Formats](https://github.com/cvjena/JeFaPaTo/wiki/Input-File-Formats)
 * [Output File Formats](https://github.com/cvjena/JeFaPaTo/wiki/Output-File-Formats)
 * [Computer Vision Models and Further Methods](https://github.com/cvjena/JeFaPaTo/wiki/Computer-Vision-Models-and-Further-Methods)
