@@ -87,5 +87,3 @@ Here, we will briefly list the facial features used, their computation, their ra
 50 - noseSneerLeft;
 51 - noseSneerRight;
 52 - tongueOut;
-
-# Eye Blink
