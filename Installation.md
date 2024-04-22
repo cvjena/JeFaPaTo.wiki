@@ -7,6 +7,17 @@ If you decide to use `venv`, please refer to the [venv documentation](https://do
 
 If you have issues with the `venv` installation, you can find some inspiration in the [build_mac-intel_v13.sh](build_mac-intel_v13.sh) script, as we used it to build the binaries for macOS to avoid conflicts with the `conda` python.
 
+### Mac Versions
+
+As the prebuilt version of `JeFaPaTo` are not signed, your Mac might not open them.
+To circumvent this issue, please do the following steps (from the official Mac [help page](https://support.apple.com/en-ph/guide/mac-help/mh40616/mac)):
+
+1. In the Finder on your Mac, locate the app you want to open.
+2. Don’t use Launchpad to do this. Launchpad doesn’t allow you to access the shortcut menu.
+3. Control-click the app icon, then choose Open from the shortcut menu.
+4. Click Open. (The app is saved as an exception to your security settings, and you can open it in the future by double-clicking it just as you can any registered app.)
+
+
 ## Prerequisites
 
 JeFaPaTo utilizes only packages available through the `python package index (PyPI)`. We did our best to enforce the correct versioning of the dependencies, but we cannot guarantee that the installation will work with newer versions of the packages. Also, for sending notifications via `plyer,` some systems need further dependencies, but we hope to get them all. Please refer to the [plyer documentation](https://plyer.readthedocs.io/en/latest/) for further instructions if you encounter any issues, and please let us know via the [issue tracker](https://github.com/cvjena/JeFaPaTo/issues/new).
