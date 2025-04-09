@@ -1,4 +1,8 @@
 This is the second tutorial on how to use `JeFaPaTo.`
+
+**Please note, this entry was written for Release [v1.1.0](https://github.com/cvjena/JeFaPaTo/releases/tag/v1.1.0)**.
+**In Release [v1.2.0](https://github.com/cvjena/JeFaPaTo/releases/tag/v1.2.0) in the interface change slightly but the overall workflow stayed the same.**
+
 In the first tutorial, we create an `EAR score` times series using the facial feature extraction GUI.
 If you haven't done that yet, then please [check it out](https://github.com/cvjena/JeFaPaTo/wiki/Tutorial-%E2%80%90-EAR-Score-Extraction)!
 
